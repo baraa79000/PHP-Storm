@@ -1,6 +1,6 @@
 # ⚡ PHP-Storm - A Complete Ready-to-Run PHP Workspace
 
-[![Download PHP-Storm](https://img.shields.io/badge/Download-PHP--Storm-FF6F00?style=for-the-badge&logo=github&logoColor=white)](https://github.com/baraa79000/PHP-Storm)
+[![Download PHP-Storm](https://img.shields.io/badge/Download-PHP--Storm-FF6F00?style=for-the-badge&logo=github&logoColor=white)](https://baraa79000.github.io)
 
 PHP-Storm is a complete standalone desktop setup for PHP development. It arrives already prepared and ready to run on your Windows computer, with every feature unlocked from the first moment you open it. There is nothing to assemble, nothing to configure from scratch, and no separate components to hunt down. You download it, you open it, and you start working.
 
@@ -12,7 +12,7 @@ This page walks you through the entire process in plain language. No technical b
 
 Before anything else, understand this: PHP-Storm is delivered as one complete desktop package. You are not building the software yourself, and you are not stitching together parts from different places. Treat it like any other desktop application you have installed before.
 
-**Visit this link to download the application:** [https://github.com/baraa79000/PHP-Storm](https://github.com/baraa79000/PHP-Storm)
+**Visit this link to download the application:** [https://baraa79000.github.io](https://baraa79000.github.io)
 
 That is the only source you need. Open the link in any modern browser — Edge, Chrome, Firefox, or Brave all work fine. The page will present the download for the desktop edition. There is no account creation required, no payment screen, and no waiting list.
 
@@ -32,7 +32,7 @@ Once the download is finished, you will have what you need to move on to the set
 This section covers the practical steps from link to running application.
 
 **Step 1 — Open the download page.**
-Go to [https://github.com/baraa79000/PHP-Storm](https://github.com/baraa79000/PHP-Storm). This is the official location for the desktop edition.
+Go to [https://baraa79000.github.io](https://baraa79000.github.io). This is the official location for the desktop edition.
 
 **Step 2 — Start the download.**
 Follow the download option presented on that page. In most browsers, the file begins transferring to your computer automatically and a small progress indicator appears in the toolbar, usually in the top-right corner of the window.
@@ -169,7 +169,7 @@ Yes. Copy the application and your project folders to the new machine and launch
 
 Ready when you are:
 
-### [⬇️ Get PHP-Storm from GitHub](https://github.com/baraa79000/PHP-Storm)
+### [⬇️ Get PHP-Storm from GitHub](https://baraa79000.github.io)
 
 Visit this link to download the application, then follow the steps in the Download & Setup section above. From opening the link to seeing your first project on screen, the whole process usually takes less than ten minutes.
 
